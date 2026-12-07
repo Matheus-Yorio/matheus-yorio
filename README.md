@@ -30,7 +30,7 @@
 - Conseguir meu **primeiro estágio** em desenvolvimento de software ou IA
 - Construir uma base sólida em **C e Python**, estruturas de dados e algoritmos
 - Estudar **Machine Learning e Deep Learning**
-- Trabalhar no futuro com **IA e engenharia de software** em uma empresa de tecnologia de grande porte
+- Trabalhar no futuro com **IA e desenvolvimento de software** em uma empresa de tecnologia de grande porte
 
 ## 🛠️ Tecnologias
 
